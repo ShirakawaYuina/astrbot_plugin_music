@@ -1,2 +1,3 @@
 .venv/
-astrbot_*
+.idea/
+data/
