@@ -1,3 +1,2 @@
-.venv/
-.idea/
-data/
+__pycache__/
+core/platform/test.py
